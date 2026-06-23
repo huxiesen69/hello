@@ -1,0 +1,14 @@
+.git
+.gitignore
+.pytest_cache
+.venv
+.web-venv
+.build-venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+dist
+build
+release

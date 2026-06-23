@@ -1,0 +1,17 @@
+.build-venv/
+.web-venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+build/
+dist/
+release/
+
+.pytest_cache/
+.mypy_cache/
+
+desktop_sync_settings.json
+
+*.log

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{{ app_name }}</title>
+    <meta name="theme-color" content="#3aa9b0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="皮肤复习" />
+    <link rel="manifest" href="/manifest.webmanifest?v=20260623-ui" />
+    <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=Outfit:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css?v=20260623-ui" />
+  </head>
+  <body>
+    <div class="page-glow page-glow--mint"></div>
+    <div class="page-glow page-glow--blue"></div>
+
+    <div class="app-shell">
+      <section class="status-banner status-banner--warning" id="errorBanner" hidden>
+        <div class="status-banner__icon" aria-hidden="true"></div>
+        <div class="status-banner__content">
+          <strong>同步有点慢</strong>
+          <p id="errorBannerText">正在重新连接同步服务，请稍候。</p>
+        </div>
+        <button class="ghost-button ghost-button--soft" id="retryBannerButton" type="button">重新加载</button>
+      </section>
+
+      <section class="auth-panel" id="authPanel" hidden>
+        <div class="auth-panel__header">
+          <div>
+            <p class="eyebrow-text">Public Access</p>
+            <h2>先输入同步口令</h2>
+            <p id="authHelpText">
+              这个公网地址已开启访问保护。输入口令后，手机、平板和电脑都可以在任何网络下访问同一份复习数据。
+            </p>
+          </div>
+        </div>
+        <form class="auth-panel__form" id="authForm">
+          <label class="field">
+            <span>同步口令</span>
+            <input
+              id="authTokenInput"
+              type="password"
+              autocomplete="current-password"
+              placeholder="输入部署到云端时设置的访问口令"
+            />
+          </label>
+          <div class="auth-panel__actions">
+            <button class="ghost-button ghost-button--panel" id="clearAuthButton" type="button">清除口令</button>
+            <button class="solid-button" id="saveAuthButton" type="submit">保存并连接</button>
+          </div>
+        </form>
+      </section>
+
+      <header class="hero">
+        <div class="hero__copy">
+          <div class="hero__eyebrows">
+            <span class="eyebrow-pill">Mobile Sync</span>
+            <span class="eyebrow-pill eyebrow-pill--soft">轻学习模式</span>
+          </div>
+          <h1>皮肤科复习提醒器</h1>
+          <p class="hero__text">
+            手机网页 / PWA 版本，适合 iPhone 和 Android 使用。多个设备访问同一服务时，会自动同步同一份复习进度。
+          </p>
+          <div class="hero__mini-pills" aria-label="功能特点">
+            <span>分类复习</span>
+            <span>多设备同步</span>
+            <span>进度可视化</span>
+          </div>
+        </div>
+
+        <div class="hero__panel">
+          <div class="hero__focus">
+            <span class="hero__focus-label">下一步建议</span>
+            <strong id="heroFocusTitle">正在准备今日复习重点</strong>
+            <p id="heroFocusText">系统会根据待复习和逾期情况，帮你快速找到现在最该处理的内容。</p>
+          </div>
+          <div class="hero__actions">
+            <button class="ghost-button ghost-button--bright" id="installButton" hidden>安装到主屏幕</button>
+            <button class="ghost-button ghost-button--bright" id="exportButton">导出记录</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="sync-banner" id="syncBanner">
+        <div class="sync-banner__icon" aria-hidden="true"></div>
+        <div class="sync-banner__content">
+          <strong>多设备同步</strong>
+          <p id="syncBannerText">正在检测同步地址…</p>
+        </div>
+      </section>
+
+      <section class="overview-card">
+        <div class="section-card__header section-card__header--compact">
+          <div>
+            <h2>进度总览</h2>
+            <p>先把最紧急的内容完成掉，其他节奏系统会帮你继续盯住。</p>
+          </div>
+        </div>
+        <section class="summary-grid" id="summaryGrid" aria-live="polite"></section>
+      </section>
+
+      <section class="control-card">
+        <div class="toolbar">
+          <label class="search-field">
+            <span>搜索词条</span>
+            <div class="search-field__input-wrap">
+              <span class="search-field__icon" aria-hidden="true"></span>
+              <input id="searchInput" type="search" placeholder="输入疾病名、备注、共识名" />
+            </div>
+          </label>
+          <div class="toolbar__buttons">
+            <button class="solid-button" id="addItemButton">新增词条</button>
+          </div>
+        </div>
+
+        <div class="tabs-shell">
+          <div class="tabs-shell__row">
+            <span class="tabs-shell__label">按频率查看</span>
+            <section class="segmented" id="tabBar" aria-label="分类切换"></section>
+          </div>
+          <div class="tabs-shell__row">
+            <span class="tabs-shell__label">按状态筛选</span>
+            <section class="filter-chips" id="filterChips" aria-label="状态筛选"></section>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-card section-card--main">
+        <div class="section-card__header">
+          <div>
+            <h2 id="sectionTitle">正在加载…</h2>
+            <p id="sectionMeta">请稍候，正在整理你的复习面板。</p>
+          </div>
+          <div class="section-stats" id="sectionStats"></div>
+        </div>
+        <div class="card-grid" id="cardGrid"></div>
+      </section>
+
+      <section class="section-card section-card--history">
+        <div class="section-card__header">
+          <div>
+            <h2>最近记录</h2>
+            <p>随时回看最近几次操作，确认节奏是否按计划推进。</p>
+          </div>
+        </div>
+        <div class="history-list" id="historyList"></div>
+      </section>
+    </div>
+
+    <dialog class="modal" id="itemModal">
+      <form class="modal__form" id="itemForm" method="dialog">
+        <div class="modal__header">
+          <div>
+            <p class="eyebrow-text">Manage Item</p>
+            <h3 id="modalTitle">新增词条</h3>
+          </div>
+          <button class="icon-button" type="button" id="closeModalButton" aria-label="关闭弹窗">关闭</button>
+        </div>
+
+        <p class="modal__hint">修改这里的内容不会影响其他功能逻辑，保存后会立刻同步到当前服务。</p>
+
+        <input id="itemIdInput" type="hidden" />
+
+        <label class="field">
+          <span>名称</span>
+          <input id="itemNameInput" type="text" maxlength="80" required />
+        </label>
+
+        <div class="field-row">
+          <label class="field">
+            <span>分类</span>
+            <select id="itemCategoryInput"></select>
+          </label>
+          <label class="field">
+            <span>频率（天）</span>
+            <input id="itemIntervalInput" type="number" min="1" max="365" required />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>备注</span>
+          <textarea id="itemNotesInput" rows="4" maxlength="500" placeholder="可以记录教材来源、提醒重点或临床易混淆点"></textarea>
+        </label>
+
+        <div class="modal__footer">
+          <button class="danger-button" id="deleteItemButton" type="button" hidden>删除</button>
+          <div class="modal__footer-spacer"></div>
+          <button class="ghost-button ghost-button--panel" id="cancelModalButton" type="button">取消</button>
+          <button class="solid-button" type="submit">保存</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      window.__APP_NAME__ = "{{ app_name }}";
+      window.__APP_CONFIG__ = {{ app_config | tojson }};
+    </script>
+    <script type="module" src="/static/app.js?v=20260623-ui"></script>
+  </body>
+</html>

@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "app_name": "皮肤科复习提醒器",
+    "seeded_from": "知识点梳理时间线.pdf",
+    "seed_year": 2026,
+    "note": "根据 PDF 提取的初始条目，后续可在软件内继续增删改。"
+  },
+  "items": [
+    {
+      "id": "hf-acne",
+      "name": "痤疮",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-03-26",
+      "history": [
+        {
+          "date": "2026-03-26",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-condyloma",
+      "name": "尖锐湿疣",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-05-13",
+      "notes": "PDF 中该条目提取到 4.4 与 5.13 两个初始日期，已一并保留。",
+      "history": [
+        {
+          "date": "2026-04-04",
+          "note": "PDF 导入：初始记录 1"
+        },
+        {
+          "date": "2026-05-13",
+          "note": "PDF 导入：初始记录 2"
+        }
+      ]
+    },
+    {
+      "id": "hf-pityriasis-alba",
+      "name": "白色糠疹",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-04-08",
+      "history": [
+        {
+          "date": "2026-04-08",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-pityriasis-rosea",
+      "name": "玫瑰糠疹",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-04-08",
+      "history": [
+        {
+          "date": "2026-04-08",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-melanonychia",
+      "name": "甲母痣",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-04-09",
+      "history": [
+        {
+          "date": "2026-04-09",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-freckles",
+      "name": "雀斑",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-04-10",
+      "history": [
+        {
+          "date": "2026-04-10",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-melasma",
+      "name": "黄褐斑",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-04-10",
+      "history": [
+        {
+          "date": "2026-04-10",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-prurigo",
+      "name": "痒疹",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-04-11",
+      "history": [
+        {
+          "date": "2026-04-11",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-herpes-simplex",
+      "name": "单纯疱疹",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-05-01",
+      "history": [
+        {
+          "date": "2026-04-27",
+          "note": "PDF 导入：教材"
+        },
+        {
+          "date": "2026-05-01",
+          "note": "PDF 导入：中国临床皮肤病学"
+        }
+      ]
+    },
+    {
+      "id": "hf-syphilis",
+      "name": "梅毒",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-05-08",
+      "history": [
+        {
+          "date": "2026-05-08",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-genital-herpes",
+      "name": "生殖器疱疹",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-05-13",
+      "history": [
+        {
+          "date": "2026-05-13",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-hsp",
+      "name": "过敏性紫癜",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-05-15",
+      "history": [
+        {
+          "date": "2026-05-15",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-eczema",
+      "name": "湿疹",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-05-15",
+      "history": [
+        {
+          "date": "2026-05-15",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-atopic-dermatitis",
+      "name": "特应性皮炎",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-05-20",
+      "history": [
+        {
+          "date": "2026-05-20",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-contact-dermatitis",
+      "name": "接触性皮炎",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-05-20",
+      "history": [
+        {
+          "date": "2026-05-20",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-vitiligo",
+      "name": "白癜风",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-06-01",
+      "history": [
+        {
+          "date": "2026-06-01",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "hf-psoriasis",
+      "name": "银屑病",
+      "category": "高频疾病",
+      "interval_days": 7,
+      "last_reviewed_at": "2026-06-05",
+      "history": [
+        {
+          "date": "2026-06-05",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "mf-senile-leukoderma",
+      "name": "老年性白斑",
+      "category": "中频疾病",
+      "interval_days": 14,
+      "last_reviewed_at": "2026-04-11",
+      "history": [
+        {
+          "date": "2026-04-11",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "mf-gonorrhea",
+      "name": "淋病",
+      "category": "中频疾病",
+      "interval_days": 14,
+      "last_reviewed_at": "2026-05-12",
+      "history": [
+        {
+          "date": "2026-05-12",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "mf-chlamydia",
+      "name": "生殖道衣原体感染",
+      "category": "中频疾病",
+      "interval_days": 14,
+      "last_reviewed_at": "2026-05-12",
+      "history": [
+        {
+          "date": "2026-05-12",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "mf-palmoplantar-keratoderma",
+      "name": "遗传性掌跖角化病",
+      "category": "中频疾病",
+      "interval_days": 14,
+      "last_reviewed_at": "2026-05-19",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "mf-exfoliative-keratolysis",
+      "name": "剥脱性角质松解症",
+      "category": "中频疾病",
+      "interval_days": 14,
+      "last_reviewed_at": "2026-05-19",
+      "history": [
+        {
+          "date": "2026-05-19",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "mf-erythrasma",
+      "name": "红癣",
+      "category": "中频疾病",
+      "interval_days": 14,
+      "last_reviewed_at": "2026-06-09",
+      "history": [
+        {
+          "date": "2026-06-09",
+          "note": "PDF 导入：中国临床皮肤病学"
+        }
+      ]
+    },
+    {
+      "id": "lf-hiv",
+      "name": "艾滋病",
+      "category": "低频疾病",
+      "interval_days": 30,
+      "last_reviewed_at": "2026-05-13",
+      "history": [
+        {
+          "date": "2026-05-13",
+          "note": "PDF 导入：教材"
+        }
+      ]
+    },
+    {
+      "id": "lf-pitted-keratolysis",
+      "name": "窝状角质松解症",
+      "category": "低频疾病",
+      "interval_days": 30,
+      "last_reviewed_at": "2026-06-08",
+      "history": [
+        {
+          "date": "2026-06-08",
+          "note": "PDF 导入：中国临床皮肤病学"
+        }
+      ]
+    },
+    {
+      "id": "lf-trichomycosis",
+      "name": "腋毛癣",
+      "category": "低频疾病",
+      "interval_days": 30,
+      "last_reviewed_at": "2026-06-09",
+      "history": [
+        {
+          "date": "2026-06-09",
+          "note": "PDF 导入：中国临床皮肤病学"
+        }
+      ]
+    },
+    {
+      "id": "other-antihistamines",
+      "name": "药物说明书：抗组胺药",
+      "category": "其它知识点",
+      "interval_days": 30,
+      "last_reviewed_at": "2026-04-22",
+      "notes": "PDF 中该条目包含梳理时间 2026-03-31 和复习时间 2026-04-22，当前按 30 天周期管理。",
+      "history": [
+        {
+          "date": "2026-03-31",
+          "note": "PDF 导入：梳理时间"
+        },
+        {
+          "date": "2026-04-22",
+          "note": "PDF 导入：复习时间"
+        }
+      ]
+    },
+    {
+      "id": "other-topical-steroid-consensus",
+      "name": "规范外用糖皮质激素类药物专家共识（2015）",
+      "category": "其它知识点",
+      "interval_days": 30,
+      "last_reviewed_at": "2026-04-01",
+      "history": [
+        {
+          "date": "2026-04-01",
+          "note": "PDF 导入：梳理时间"
+        }
+      ]
+    },
+    {
+      "id": "other-syphilis-serofast",
+      "name": "梅毒血清固定临床管理专家共识",
+      "category": "其它知识点",
+      "interval_days": 30,
+      "last_reviewed_at": "2026-05-11",
+      "history": [
+        {
+          "date": "2026-05-11",
+          "note": "PDF 导入：梳理时间"
+        }
+      ]
+    },
+    {
+      "id": "other-vitiligo-consensus",
+      "name": "白癜风诊疗共识（2024）",
+      "category": "其它知识点",
+      "interval_days": 30,
+      "last_reviewed_at": "2026-06-04",
+      "history": [
+        {
+          "date": "2026-06-04",
+          "note": "PDF 导入：梳理时间"
+        }
+      ]
+    }
+  ]
+}
